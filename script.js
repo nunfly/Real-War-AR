@@ -66,3 +66,22 @@ footer {
   font-size: 12px;
   color: #c5d0b5;
 }
+function playGame() {
+  alert("REAL WAR AR: AR Camera mode coming soon!");
+}
+
+function multiplayer() {
+  const code = prompt("Enter your room code:");
+  if (code) {
+    alert("Joining room: " + code);
+  }
+}
+
+function weapons() {
+  alert("Weapon selection coming soon!");
+}
+
+function settings() {
+  alert("Settings coming soon!");
+}
+
